@@ -33,11 +33,14 @@ jobs:
         rosdistro:
           - humble
           - jazzy
+          - lyrical
         include:
           - rosdistro: humble
             container: ros:humble
           - rosdistro: jazzy
             container: ros:jazzy
+          - rosdistro: lyrical
+            container: ros:lyrical
     steps:
       - name: Set PR fetch depth
         run: echo "PR_FETCH_DEPTH=$(( ${{ github.event.pull_request.commits }} + 1 ))" >> "${GITHUB_ENV}"
