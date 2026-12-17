@@ -25,11 +25,14 @@ jobs:
         rosdistro:
           - humble
           - jazzy
+          - lyrical
         include:
           - rosdistro: humble
             container: ros:humble
           - rosdistro: jazzy
             container: ros:jazzy
+          - rosdistro: lyrical
+            container: ros:lyrical
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
